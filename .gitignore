@@ -1,0 +1,6 @@
+config.json
+error.log
+Output/
+__pycache__/
+*.pyc
+.claude/
